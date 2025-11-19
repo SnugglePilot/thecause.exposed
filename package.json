@@ -1,0 +1,18 @@
+{
+  "name": "choose-your-own-adventure-wiki",
+  "version": "1.0.0",
+  "description": "A choose-your-own-adventure style wiki site",
+  "main": "scripts/build.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "preview": "npx serve dist"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "marked": "^11.1.1"
+  },
+  "devDependencies": {}
+}
+
