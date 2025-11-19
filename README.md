@@ -1,23 +1,17 @@
-# Choose Your Own Adventure Wiki Site
+# The Cause
 
-A static choose-your-own-adventure style wiki site that reads markdown files and presents them as an interactive adventure with clickable choices.
+A static choose-your-path style wiki site. Constructed with markdown, published to pages.
 
 ## Features
 
 - Markdown-based content in `/content` folder
 - Wiki-style linking between pages
-- Choose-your-own-adventure presentation with large, touch-friendly buttons
-- Automatic deployment to GitHub Pages via GitHub Actions
+- Custom formatting for choose-your-path buttons
 - Responsive design for mobile and desktop
 
 ## Setup
 
-1. Install dependencies:
-```bash
-npm install
-```
-
-2. Create markdown files in the `/content` directory. Each file should contain:
+Create markdown files in the `/content` directory. Each file should contain:
    - The main prompt text
    - Choice links in the format: `[Choice Text](target-page.md)`
 
@@ -30,7 +24,18 @@ You stand at a crossroads. Three paths stretch before you.
 [Go South](south.md)
 ```
 
-## Building
+## Deployment
+
+The site automatically deploys to GitHub Pages when you push to the `main` branch via GitHub Actions.
+
+## Local Builds
+
+Not necessary, but if you like.
+
+1. Install dependencies:
+```bash
+npm install
+```
 
 Run the build script to generate the static site:
 ```bash
@@ -45,15 +50,6 @@ To preview the site locally:
 ```bash
 npm run preview
 ```
-
-## Deployment
-
-The site automatically deploys to GitHub Pages when you push to the `main` branch via GitHub Actions.
-
-To set up GitHub Pages:
-1. Go to your repository Settings > Pages
-2. Under "Source", select "GitHub Actions" (not "Deploy from a branch")
-3. Push to `main` branch to trigger deployment
 
 ## Project Structure
 
@@ -78,4 +74,3 @@ To set up GitHub Pages:
 3. It generates a `pages.json` file with all page data
 4. The frontend uses hash-based routing (`#page-name`) to navigate between pages
 5. Each page displays its content and generates choice buttons dynamically
-
