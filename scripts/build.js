@@ -85,7 +85,10 @@ function build() {
   // Copy CSS file
   const stylesCss = fs.readFileSync(path.join(SRC_DIR, 'styles.css'), 'utf-8');
   fs.writeFileSync(path.join(DIST_DIR, 'styles.css'), stylesCss);
-  
+
+  // Create CNAME file for GitHub Pages custom domain
+  fs.writeFileSync(path.join(DIST_DIR, 'CNAME'), 'thecause.exposed');
+
   console.log(`Built ${Object.keys(pages).length} pages`);
   console.log('Build complete!');
 }
